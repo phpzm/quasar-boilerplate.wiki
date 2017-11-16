@@ -1,19 +1,19 @@
-## Informações sobre o Bootstrap
+## Information about the Bootstrap
 
 ### Bootstrap/Configure
-Aqui aonde você define todas as configurações padrões do dashboard
+Here where you set all the default dashboard settings
 
 * Auth.js
 
 ```js
-// Dados que serão enviados para sua API
-// Aqui você define como será a forma das variáveis
+// Data that will be sent to your API
+// Here you define how variables are going to be
 export const configureAuth = (credentials) => {
   return { user: credentials.user, password: credentials.password }
 }
 
-// Data do form de Login
-// Você pode deixar em branco ou deixar esses valores para tests
+// Form Data of Login
+// You can leave this blank or leave these values for tests
 export const configureAuthData = { user: 'test@test.com', password: '123456' }
 ```
 * Buttons.js
