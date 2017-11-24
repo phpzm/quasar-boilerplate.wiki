@@ -1,9 +1,9 @@
-## Information about the Bootstrap
+# Information about the Bootstrap
 
 ### Bootstrap/Configure
 Here where you set all the default dashboard settings
 
-* Auth.js
+### Auth.js
 
 ```js
 // Data that will be sent to your API
@@ -16,59 +16,59 @@ export const configureAuth = (credentials) => {
 // You can leave this blank or leave these values for tests
 export const configureAuthData = { user: 'test@test.com', password: '123456' }
 ```
-* Buttons.js
+### Buttons.js
 ```js
 coming..
 ```
-* Crud.js
+### Crud.js
 ```js
 coming..
 ```
-* Dashboard.js
+### Dashboard.js
 ```js
 coming..
 ```
-* Field.js
+### Field.js
 ```js
 coming..
 ```
-* Form.js
+### Form.js
 ```js
 coming..
 ```
-* Grid.js
+### Grid.js
 ```js
 coming..
 ```
-* Http.js
+### Http.js
 ```js
 coming..
 ```
-* Operations.js
+### Operations.js
 ```js
 coming..
 ```
-* Path.js
+### Path.js
 ```js
 coming..
 ```
-* Permission.js
+### Permission.js
 ```js
 line 44 return false // true for bypass acl
 ```
-* Search.js
+### Search.js
 ```js
 coming..
 ```
-* Token.js
+### Token.js
 ```js
 coming..
 ```
-* tooltip.js
+### tooltip.js
 ```js
 coming..
 ```
-* User.js
+### User.js
 ```js
 coming..
 ```
