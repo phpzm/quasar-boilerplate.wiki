@@ -54,7 +54,7 @@ coming..
 ```
 ### Permission.js
 ```js
-line 44 return false // true for bypass ACL routes
+Line 44 return false // true for bypass ACL routes
 ```
 ### Search.js
 ```js
