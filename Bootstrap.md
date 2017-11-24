@@ -26,7 +26,7 @@ coming..
 ```
 ### Dashboard.js
 ```js
-Line 6 const bypass = false // bypass drawer menu / false for use ACL
+Line 6 const bypass = false // true for bypass drawer menu / false for use ACL
 ```
 ### Field.js
 ```js
@@ -54,7 +54,7 @@ coming..
 ```
 ### Permission.js
 ```js
-Line 44 return false // true for bypass ACL routes
+Line 44 return false // false for use ACL routes, true for bypass ACL routes
 ```
 ### Search.js
 ```js
