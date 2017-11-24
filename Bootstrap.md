@@ -54,7 +54,7 @@ coming..
 ```
 * Permission.js
 ```js
-coming..
+line 44 return false // true for bypass acl
 ```
 * Search.js
 ```js
